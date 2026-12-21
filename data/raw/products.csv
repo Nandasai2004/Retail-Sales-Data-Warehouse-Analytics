@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price,supplier_name
+P001,Laptop,Electronics,55000,Tech Supplies
+P002,Smartphone,Electronics,25000,Mobile World
+P003,Office Chair,Furniture,6500,Comfort Furnishings
+P004,Desk,Furniture,9000,Comfort Furnishings
+P005,Headphones,Accessories,2500,Sound Hub
