@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,supplier_name
+P001,Wireless Mouse,Electronics,3366.88,Supplier 1
+P002,Rice 5kg,Grocery,2395.15,Supplier 2
+P003,Cotton T-Shirt,Clothing,2858.79,Supplier 3
+P004,Mixer Grinder,,3842.62,Supplier 4
+P005,Face Wash,Beauty,3200.99,Supplier 5
+P006,Bluetooth Speaker,Electronics,2801.38,Supplier 6
+P007,Cooking Oil 1L,Grocery,2829.1,Supplier 7
+P008,Jeans,Clothing,-250.0,Supplier 8
+P009,Water Bottle,Home & Kitchen,226.78,Supplier 1
+P010,Shampoo,Beauty,2225.83,Supplier 2
+P011,Wireless Mouse 2,Electronics,1131.83,Supplier 3
+P012,,Grocery,2087.0,Supplier 4
+P013,Cotton T-Shirt 2,Clothing,4278.01,Supplier 5
+P014,Mixer Grinder 2,Home & Kitchen,1227.15,Supplier 6
+P015,Face Wash 2,Beauty,362.14,Supplier 7
+P016,Bluetooth Speaker 2,Electronics,1460.82,Supplier 8
+P017,Cooking Oil 1L 2,Grocery,1520.95,Supplier 1
+P018,Jeans 2,Clothing,3334.94,Supplier 2
+P019,Water Bottle 2,Home & Kitchen,2818.38,Supplier 3
+P020,Shampoo 2,Beauty,3935.7,Supplier 4
+P021,Wireless Mouse 3,Electronics,3346.74,Supplier 5
+P022,Rice 5kg 3,Grocery,2076.46,Supplier 6
+P023,Cotton T-Shirt 3,Clothing,4084.05,Supplier 7
+P024,Mixer Grinder 3,Home & Kitchen,897.34,Supplier 8
+P025,Face Wash 3,Beauty,186.86,Supplier 1
+P026,Bluetooth Speaker 3,Electronics,518.49,Supplier 2
+P027,Cooking Oil 1L 3,Grocery,3632.62,Supplier 3
+P028,Jeans 3,Clothing,2349.75,Supplier 4
+P029,Water Bottle 3,Home & Kitchen,869.26,Supplier 5
+P030,Shampoo 3,Beauty,2542.65,Supplier 6
