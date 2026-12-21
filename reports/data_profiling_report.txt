@@ -1,0 +1,152 @@
+
+========== Customers ==========
+
+Number of Records and Columns:
+(5, 6)
+
+Missing Values:
+customer_id          0
+customer_name        0
+Email                0
+City                 0
+State                0
+registration_date    0
+dtype: int64
+
+Duplicate Records:
+0
+
+Data Types:
+customer_id          str
+customer_name        str
+Email                str
+City                 str
+State                str
+registration_date    str
+dtype: object
+
+Statistical Summary:
+       customer_id customer_name  ...        State registration_date
+count            5             5  ...            5                 5
+unique           5             5  ...            4                 5
+top           C001  Rahul Sharma  ...  Maharashtra        2025-01-10
+freq             1             1  ...            2                 1
+
+[4 rows x 6 columns]
+
+========== Products ==========
+
+Number of Records and Columns:
+(5, 5)
+
+Missing Values:
+product_id       0
+product_name     0
+category         0
+unit_price       0
+supplier_name    0
+dtype: int64
+
+Duplicate Records:
+0
+
+Data Types:
+product_id         str
+product_name       str
+category           str
+unit_price       int64
+supplier_name      str
+dtype: object
+
+Statistical Summary:
+       product_id product_name     category    unit_price        supplier_name
+count           5            5            5      5.000000                    5
+unique          5            5            3           NaN                    4
+top          P001       Laptop  Electronics           NaN  Comfort Furnishings
+freq            1            1            2           NaN                    2
+mean          NaN          NaN          NaN  19600.000000                  NaN
+std           NaN          NaN          NaN  21556.321579                  NaN
+min           NaN          NaN          NaN   2500.000000                  NaN
+25%           NaN          NaN          NaN   6500.000000                  NaN
+50%           NaN          NaN          NaN   9000.000000                  NaN
+75%           NaN          NaN          NaN  25000.000000                  NaN
+max           NaN          NaN          NaN  55000.000000                  NaN
+
+========== Stores ==========
+
+Number of Records and Columns:
+(8, 5)
+
+Missing Values:
+store_id         0
+store_name       0
+city             0
+state            0
+store_manager    0
+dtype: int64
+
+Duplicate Records:
+0
+
+Data Types:
+store_id         str
+store_name       str
+city             str
+state            str
+store_manager    str
+dtype: object
+
+Statistical Summary:
+       store_id       store_name       city      state store_manager
+count         8                8          8          8             8
+unique        8                8          8          7             8
+top        S001  Retail Store 01  BANGALORE  Karnataka    Manager 01
+freq          1                1          1          2             1
+
+========== Sales ==========
+
+Number of Records and Columns:
+(603, 9)
+
+Missing Values:
+transaction_id      0
+customer_id         0
+product_id          0
+store_id            0
+transaction_date    0
+quantity            1
+unit_price          0
+discount            0
+payment_mode        1
+dtype: int64
+
+Duplicate Records:
+3
+
+Data Types:
+transaction_id          str
+customer_id             str
+product_id              str
+store_id                str
+transaction_date        str
+quantity            float64
+unit_price          float64
+discount            float64
+payment_mode            str
+dtype: object
+
+Statistical Summary:
+       transaction_id customer_id  ...       discount payment_mode
+count             603         603  ...     603.000000          602
+unique            600         121  ...            NaN            4
+top           T000001       C0037  ...            NaN         Card
+freq                2          19  ...            NaN          165
+mean              NaN         NaN  ...    1791.923980          NaN
+std               NaN         NaN  ...   40717.753541          NaN
+min               NaN         NaN  ...     -50.000000          NaN
+25%               NaN         NaN  ...      57.530000          NaN
+50%               NaN         NaN  ...     125.600000          NaN
+75%               NaN         NaN  ...     208.220000          NaN
+max               NaN         NaN  ...  999999.000000          NaN
+
+[11 rows x 9 columns]

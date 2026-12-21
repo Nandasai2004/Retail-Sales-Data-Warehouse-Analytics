@@ -1,0 +1,9 @@
+store_id,store_name,city,state,store_manager
+S001,Retail Store 01,Bengaluru,Karnataka,Manager 01
+S002,Retail Store 02,Hyderabad,Telangana,Manager 02
+S003,Retail Store 03,Chennai,Tamil Nadu,Manager 03
+S004,Retail Store 04,Mumbai,Maharashtra,Manager 04
+S005,Retail Store 05,Pune,Maharashtra,Manager 05
+S006,Retail Store 06,Delhi,Delhi,Manager 06
+S007,Retail Store 07,Mysuru,Karnataka,Manager 07
+S008,Retail Store 08,Vijayawada,Andhra Pradesh,Manager 08
