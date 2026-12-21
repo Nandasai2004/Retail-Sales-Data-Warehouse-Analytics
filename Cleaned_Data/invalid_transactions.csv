@@ -1,0 +1,4 @@
+transaction_id,customer_id,product_id,store_id,transaction_date,quantity,unit_price,discount,payment_mode
+T000005,C0010,P003,S004,2026-05-21,-2.0,2820.86,60.71,Net Banking
+T000011,C0036,P001,S002,2025-02-15,7.0,0.0,234.82,Cash
+T000036,C0050,P004,S003,2025-10-26,,4017.76,260.25,UPI

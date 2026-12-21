@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,supplier_name,invalid_product_price
+P001,Wireless Mouse,Electronics,3366.88,Supplier 1,False
+P002,Rice 5kg,Grocery,2395.15,Supplier 2,False
+P003,Cotton T-Shirt,Clothing,2858.79,Supplier 3,False
+P004,Mixer Grinder,Unknown,3842.62,Supplier 4,False
+P005,Face Wash,Beauty,3200.99,Supplier 5,False
+P006,Bluetooth Speaker,Electronics,2801.38,Supplier 6,False
+P007,Cooking Oil 1L,Grocery,2829.1,Supplier 7,False
+P008,Jeans,Clothing,-250.0,Supplier 8,True
+P009,Water Bottle,Home & Kitchen,226.78,Supplier 1,False
+P010,Shampoo,Beauty,2225.83,Supplier 2,False
+P011,Wireless Mouse 2,Electronics,1131.83,Supplier 3,False
+P012,Unknown Product,Grocery,2087.0,Supplier 4,False
+P013,Cotton T-Shirt 2,Clothing,4278.01,Supplier 5,False
+P014,Mixer Grinder 2,Home & Kitchen,1227.15,Supplier 6,False
+P015,Face Wash 2,Beauty,362.14,Supplier 7,False
+P016,Bluetooth Speaker 2,Electronics,1460.82,Supplier 8,False
+P017,Cooking Oil 1L 2,Grocery,1520.95,Supplier 1,False
+P018,Jeans 2,Clothing,3334.94,Supplier 2,False
+P019,Water Bottle 2,Home & Kitchen,2818.38,Supplier 3,False
+P020,Shampoo 2,Beauty,3935.7,Supplier 4,False
+P021,Wireless Mouse 3,Electronics,3346.74,Supplier 5,False
+P022,Rice 5kg 3,Grocery,2076.46,Supplier 6,False
+P023,Cotton T-Shirt 3,Clothing,4084.05,Supplier 7,False
+P024,Mixer Grinder 3,Home & Kitchen,897.34,Supplier 8,False
+P025,Face Wash 3,Beauty,186.86,Supplier 1,False
+P026,Bluetooth Speaker 3,Electronics,518.49,Supplier 2,False
+P027,Cooking Oil 1L 3,Grocery,3632.62,Supplier 3,False
+P028,Jeans 3,Clothing,2349.75,Supplier 4,False
+P029,Water Bottle 3,Home & Kitchen,869.26,Supplier 5,False
+P030,Shampoo 3,Beauty,2542.65,Supplier 6,False
